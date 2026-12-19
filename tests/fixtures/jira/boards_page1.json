@@ -1,0 +1,4 @@
+{"maxResults": 2, "startAt": 0, "isLast": false, "values": [
+  {"id": 101, "name": "Fake Scrum Board A", "type": "scrum"},
+  {"id": 102, "name": "Fake Scrum Board B", "type": "scrum"}
+]}

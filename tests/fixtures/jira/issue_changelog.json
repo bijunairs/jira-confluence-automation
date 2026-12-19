@@ -1,0 +1,23 @@
+{
+  "id": "50001",
+  "key": "EPMCIACCTL-1",
+  "changelog": {
+    "startAt": 0,
+    "maxResults": 100,
+    "total": 2,
+    "histories": [
+      {
+        "id": "9001",
+        "created": "2026-11-24T10:00:00.000+0000",
+        "author": {"displayName": "Fake User"},
+        "items": [{"field": "status", "fromString": "To Do", "toString": "In Progress"}]
+      },
+      {
+        "id": "9002",
+        "created": "2026-11-25T11:30:00.000+0000",
+        "author": {"displayName": "Fake User"},
+        "items": [{"field": "Story Points", "fromString": "3", "toString": "5"}]
+      }
+    ]
+  }
+}

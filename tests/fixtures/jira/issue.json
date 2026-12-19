@@ -1,0 +1,15 @@
+{
+  "id": "50001",
+  "key": "EPMCIACCTL-1",
+  "fields": {
+    "summary": "Fake story with estimate and sprint",
+    "issuetype": {"name": "Story"},
+    "status": {"name": "In Progress"},
+    "assignee": {"displayName": "Fake User", "emailAddress": "fake.user@example.com"},
+    "created": "2026-11-23T09:00:00.000+0000",
+    "customfield_10016": 5.0,
+    "customfield_10020": [
+      {"id": 202, "name": "Sprint 2", "state": "active", "boardId": 101}
+    ]
+  }
+}
