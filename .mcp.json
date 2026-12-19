@@ -1,0 +1,41 @@
+{
+	"mcpServers": {
+		"time": {
+			"type": "stdio",
+			"command": "docker",
+			"args": [
+				"run",
+				"-i",
+				"--rm",
+				"-e",
+				"LOCAL_TIMEZONE=Asia/Kolkata",
+				"mcp/time"
+			],
+			"tools": [
+				"*"
+			]
+		},
+		 "github": 
+		 { 
+      			"type": "http", 
+     			 "url": "https://api.githubcopilot.com/mcp/"
+    	},
+		"echo-windows": {
+			"type": "stdio",
+			"command": "powershell",
+			"args": [
+				"-ExecutionPolicy",
+				"Bypass",
+				"-File",
+				"./path/to/mcp-echo.ps1"
+			],
+			"tools": [
+				"*"
+			]
+		},
+		"my-mcp-server-3e76f635": {
+			"url": "https://learn.microsoft.com/api/mcp",
+			"type": "http"
+		}
+	}
+}

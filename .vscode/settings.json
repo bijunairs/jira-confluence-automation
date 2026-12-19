@@ -1,0 +1,14 @@
+{
+  "github.copilot.chat.codeGeneration.useInstructionFiles": true,
+  "chat.mcp.access": "all",
+  "chat.agent.maxRequests": 250,
+  "python.terminal.useEnvFile": true,
+  "chat.mcp.discovery.enabled": {
+    "claude-desktop": false,
+    "copilot": true,
+    "windsurf": false,
+    "cursor-global": false,
+    "cursor-workspace": false
+  },
+  "python-envs.defaultEnvManager": "ms-python.python:system"
+}

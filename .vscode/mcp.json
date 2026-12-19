@@ -1,0 +1,10 @@
+{ 
+  "servers": { 
+    "echo-windows": { 
+      "command": "powershell", 
+      "args": ["-ExecutionPolicy", "Bypass", "-File", "./tools/mcp-echo.ps1"] 
+      
+    }  
+    
+  }  
+}  

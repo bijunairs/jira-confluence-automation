@@ -1,0 +1,11 @@
+.env
+*.log
+*.txt
+!requirements.txt
+output/
+data/
+.venv/
+.pytest_cache/
+__pycache__/
+.azure/
+/ignored/
