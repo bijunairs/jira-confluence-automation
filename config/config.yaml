@@ -1,0 +1,12 @@
+jira:
+  project_key: EPMCIACCTL
+  # Run `python -m report_generator discover-fields` and paste the IDs below.
+  story_point_field: customfield_10004
+  sprint_field: customfield_11200
+  # Optional; used by tools/jira_data_extraction.py. Confirm with `discover-fields --all`.
+  epic_link_field: customfield_14500
+  parent_link_field: customfield_33601
+  # Set when the project has several Scrum boards.
+  board_id: 117960
+  # When true, `generate` continues without field IDs (story points = 0, sprint metrics skipped).
+  allow_missing_fields: false
